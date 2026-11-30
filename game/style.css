@@ -1,0 +1,48 @@
+/* Lullock page chrome: a dark, quiet room around the canvas.
+   The game itself is drawn entirely on the canvas; this file only
+   keeps the page calm and centred on a desktop screen. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #070914;
+  color: #c9cfe6;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.room {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px 16px;
+}
+
+#stage {
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 0 60px rgba(90, 110, 190, 0.25);
+  touch-action: none;
+  cursor: grab;
+}
+
+#stage:active {
+  cursor: grabbing;
+}
+
+.note {
+  max-width: 880px;
+  margin: 0;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #8f97b8;
+}
